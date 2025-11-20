@@ -4,7 +4,7 @@ export const resumeData = {
   tagline: "Building stunning web experiences",
   bio: "An EEE engineering student passionate about technology, problem-solving, and building clean, functional web experiences. Hardworking, curious, and driven by continuous learning, I enjoy exploring modern tools and creating projects that help me grow as a developer. With strong communication skills and a calm, analytical approach, I aim to become a reliable and impactful tech professional.",
   socialLinks: {
-    github: "https://github.com/yourusername",
+    github: "https://github.com/Saran-2210",
     linkedin: "https://linkedin.com/in/saran-s-945552292"
     
   },
@@ -38,7 +38,7 @@ export const resumeData = {
     },
     {
       name: "12th Grade",
-      description: "Higher secondary education with focus on computer science and mathematics.",
+      description: "Completed Higher Secondary with a strong focus on Mathematics and analytical skills.",
       grade: "94%",
       board: "CBSE",
       year: "2023"
@@ -48,7 +48,7 @@ export const resumeData = {
       description: "Currently pursuing Electrical and Electronics Engineering, 3rd year 5th semester with focus on web development.",
       grade: "8.19 CGPA",
       board: "University",
-      year: "2022-2026"
+      year: "2023-2027"
     }
   ],
   contact: {
