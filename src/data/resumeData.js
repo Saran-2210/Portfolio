@@ -9,13 +9,13 @@ export const resumeData = {
     
   },
   skills: [
-    { name: "HTML", level: "80%" },
-    { name: "CSS", level: "75%" },
-    {name:"C++",level:"70%"},
-    {name:"java",level:"80%"},
-    { name: "JavaScript", level: "80%" },
-    { name: "React", level: "80%" },
-    { name: "Node.js", level: "70%" }
+    { name: "HTML" },
+    { name: "CSS" },
+    { name: "C++" },
+    { name: "Java" },
+    { name: "JavaScript" },
+    { name: "React" },
+    { name: "Node.js" }
   ],
   projects: [
     {
